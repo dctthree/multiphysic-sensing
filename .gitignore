@@ -1,0 +1,7 @@
+node_modules/
+.next/
+dist/
+.vite/
+.wrangler/
+*.log
+.DS_Store

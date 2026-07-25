@@ -1,30 +1,30 @@
-# 多模态持续学习记忆实验室
+# Multimodal Continual Memory Lab
 
-这是一个面向可解释性、持续学习与多模态记忆机制展示的交互式 Demo。项目通过确定性合成数据流，模拟图像、信号波形和点云如何被组织为“事件记忆”，并展示了持续学习中的关键现象：
+This is an interactive demo for showcasing explainability, continual learning, and multimodal memory mechanisms. Through a deterministic synthetic data stream, the project simulates how images, waveform signals, and point clouds can be organized into an "event memory" and demonstrates key phenomena in continual learning:
 
-- 稀疏写入长期记忆的机制
-- 单模态线索触发跨模态事件重建
-- 记忆容量约束下的淘汰、合并与原型化
-- 普通顺序学习与带记忆回放的遗忘对比
+- Sparse writing into long-term memory
+- Single-modality cues triggering cross-modal event reconstruction
+- Memory-capacity-constrained forgetting, merging, and prototyping
+- Comparison between ordinary sequential learning and replay-assisted continual learning
 
-## 项目定位
+## Project Focus
 
-这个 Demo 的目标是展示“记忆如何在多模态持续学习中被选择性保存、检索和遗忘”的机制，而不是直接用于工业级识别精度评估。当前版本的数据、指标和可视化结果都基于确定性合成逻辑，适合用于论文汇报、产品演示、技术交流和作品集展示。
+The goal of this demo is to illustrate how memory can be selectively stored, retrieved, and forgotten in multimodal continual learning, rather than directly serving as an industrial-grade recognition system. The current version uses deterministic synthetic data, metrics, and visualizations, making it suitable for paper presentations, product demos, technical discussions, and portfolio showcases.
 
-## 主要亮点
+## Key Highlights
 
-- 可视化展示多模态事件流和事件记忆演化过程
-- 支持单模态线索触发完整事件记忆检索
-- 提供参数调节：唤醒阈值、容量、Top-K、速度
-- 内置默认测试流程和结果对照表，方便快速演示
+- Visualizes multimodal event streams and the evolution of event memory
+- Supports single-modality cues for full-event memory retrieval
+- Provides adjustable parameters: wake-up threshold, capacity, Top-K, and speed
+- Includes a default test flow and result comparison table for rapid demonstration
 
-## 技术栈
+## Tech Stack
 
-- 前端：Next.js + TypeScript + Vite
-- 交互展示：React 组件与可视化界面
-- 运行环境：Node.js 22.13+、npm
+- Frontend: Next.js + TypeScript + Vite
+- Interaction and UI: React-based visualization interface
+- Runtime: Node.js 22.13+ and npm
 
-## 本地运行
+## Local Run
 
 ```bash
 cd source
@@ -32,13 +32,13 @@ npm ci
 npm run dev
 ```
 
-然后在浏览器中打开：
+Then open the local address in your browser:
 
 ```text
 http://localhost:5173/
 ```
 
-## 构建与测试
+## Build and Test
 
 ```bash
 cd source
@@ -46,21 +46,21 @@ npm run build
 npm test
 ```
 
-## 项目结构
+## Project Structure
 
-- source/：前端源码与交互逻辑
-- README_TEST.md：测试说明与默认实验结果
-- PACKAGE_CONTENTS.txt：交付物清单
-- 多模态持续学习记忆实验室_技术说明与测试手册.docx：技术说明文档
+- source/: frontend source code and interaction logic
+- README_TEST.md: test instructions and default experiment results
+- PACKAGE_CONTENTS.txt: delivery checklist
+- Multimodal Continual Memory Lab Technical Manual and Test Handbook.docx: technical documentation
 
-## 适合作品集/简历的展示文案
+## Portfolio / Resume Showcase Description
 
-“多模态持续学习记忆实验室”是一个面向可解释持续学习的交互式 Demo。它通过合成事件流展示了图像、波形和点云如何被编码并组织为跨模态事件记忆，并通过稀疏写入、记忆检索、淘汰与合并机制演示了持续学习中的遗忘与保留现象。该项目适合用于展示多模态记忆系统、检索机制、可解释智能与持续学习原型设计能力。
+Multimodal Continual Memory Lab is an interactive demo for explainable continual learning. It uses a synthetic event stream to show how images, waveforms, and point clouds can be encoded and organized into cross-modal event memories, and demonstrates memory sparsification, retrieval, forgetting, and merging behaviors. The project is well suited for presenting multimodal memory systems, retrieval mechanisms, explainable AI, and continual learning prototype design capabilities.
 
-## 更短的社交平台简介
+## Short Social Media / Project Intro
 
-一个以“多模态事件记忆”为核心的持续学习演示项目，展示了如何用稀疏记忆机制实现跨模态检索与遗忘对比。适合用于算法展示、科研汇报和作品集介绍。
+A continual learning demo centered on multimodal event memory, showing how sparse memory mechanisms enable cross-modal retrieval and forgetting comparison. Suitable for algorithm demos, research presentations, and portfolio introductions.
 
-## 说明
+## Notes
 
-当前版本偏向算法机制与交互演示，数据与结果基于确定性合成逻辑，适合用于展示与技术沟通，尚不代表真实工业场景中的识别性能。
+The current version focuses on mechanism-level demonstration and interaction design. Its data and results are based on deterministic synthetic logic and are intended for display and technical communication rather than representing real-world recognition performance.
